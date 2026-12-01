@@ -1,88 +1,37 @@
-# **Hi, I'm Yash** 👋
+<a href="https://yashdagar.netlify.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/hero-linkedin-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/hero-linkedin-dark.svg" width="100%" alt="YASH DAGAR in comic lettering with stickers, an Incoming SDE at Zomato tag, B.Tech CSE UPES, LeetCode Guardian and Codeforces Expert pills, and a scrolling tech ticker"></picture></a>
 
-[![Get in Touch](https://img.shields.io/badge/Get%20In%20Touch-E74C3C?style=for-the-badge&logo=gmail&logoColor=white)](https://yashdagar.me/#contact)
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/aboutn-panels-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/aboutn-panels-dark.svg" width="100%" alt="Three comic panels: I'm Yash, I build things people use. LeetCode is home, 2352, Guardian. Next stop: Zomato, Jan 2027."></picture>
 
-<img src="home_bg.webp" alt="3D Scene" width="350" />
+<p>
+  <a href="https://github.com/yashdagar/order_karo"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/card-orderkaro-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/card-orderkaro-dark.svg" width="49%" alt="OrderKaro: food delivery that keeps working offline"></picture></a>
+  <a href="https://github.com/yashdagar/sahayak"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/card-sahayak-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/card-sahayak-dark.svg" width="49%" alt="Sahayak: you speak, we fill the form"></picture></a>
+  <a href="https://github.com/yashdagar/catan"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/card-catan-og-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/card-catan-og-dark.svg" width="49%" alt="Catan: online multiplayer Catan, 2 to 4 players"></picture></a>
+  <a href="https://github.com/yashdagar/chess"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/card-chess-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/card-chess-dark.svg" width="49%" alt="Chess: magic bitboards and live online games"></picture></a>
+</p>
 
-## **🚀 Featured Projects**
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/timeline2-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/timeline2-dark.svg" width="100%" alt="Timeline: AWS UG Dehradun 2025, Assessli 3rd place Aug 2025, Coding Ninjas SDE intern 2026, Zomato SDE Jan 2027, UPES May 2027"></picture>
 
-### **🍔 ORDERKARO**  
-*Mobile Food Delivery App*
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/stack-hd-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/stack-hd-dark.svg" width="100%" alt="Stack: Flutter, Dart, TypeScript, C++, Python, Go, Rust, React, Next.js, Angular, FastAPI, PyTorch, Supabase, Firebase, Postgres, Redis, Docker, AWS, Git"></picture>
 
-A comprehensive app built using **Flutter** and **Supabase**, offering offline-first experience via **Hive**. Designed for speed, scalability, and seamless ordering.
+<a href="https://leetcode.com/u/yash_says_hi"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/lc-graph-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/lc-graph-dark.svg" width="100%" alt="LeetCode contest rating over 55 contests, from 1462 to 2352, Guardian, top 0.42%"></picture></a>
 
-**Highlights:**
-- Offline data persistence  
-- Real-time order tracking  
-- Secure payment integration  
-- Multi-restaurant support  
+<a href="https://leetcode.com/u/yash_says_hi"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/lc-heatmap-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/lc-heatmap-dark.svg" width="100%" alt="LeetCode submissions over the last year: 317 active days, 109-day streak"></picture></a>
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/contrib-iso-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/contrib-iso-dark.svg" width="100%" alt="Isometric 3D contribution graph: 8,627 contributions in the last year"></picture>
 
----
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/polaroids-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/polaroids-dark.svg" width="100%" alt="Polaroids of Luffy the cat, Jade the kitten and a trek near Rishikesh"></picture>
 
-### **🌐 AWS DEHRADUN WEBSITE**  
-*Community Platform*
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/treks2-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/treks2-dark.svg" width="100%" alt="Trek collage: the summit, the valley, wildflowers, the stream and golden hour around Rishikesh and Dehradun"></picture>
 
-Official community website built with **React** and **Vite**. Achieved high performance with optimized Lighthouse scores and responsive design.
+<a href="mailto:by.yashdagar@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/contact-bookend-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/contact-bookend-dark.svg" width="100%" alt="Say hi! Always up for a chat. by.yashdagar@gmail.com"></picture></a>
 
-**Highlights:**
-- 95+ Lighthouse scores  
-- Fully responsive layout  
-- SEO and performance optimized  
-- Community-focused features  
+<a href="mailto:by.yashdagar@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/contact-postcard-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/contact-postcard-dark.svg" width="100%" alt="A postcard from Gurugram: thanks for reading, say hi at by.yashdagar@gmail.com"></picture></a>
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
----
-
-### **🏥 TECH ATRIOCARE WEBSITE**  
-*Healthcare Technology Platform*
-
-Led development during a **summer internship** using **Next.js**, with a focus on accessibility, UI/UX, and SEO. Contributed to a measurable improvement in user engagement.
-
-**Highlights:**
-- 25% increase in search visibility  
-- UI/UX-driven development  
-- Accessible and mobile-friendly  
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
----
-
-## **🛠️ Tech Stack**
-
-| **Frontend** | **Backend** | **Mobile** | **Database & Cloud** |
-|--------------|-------------|------------|------------------------|
-| ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) <br> ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) <br> ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) <br> ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) <br> ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) <br> ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) <br> ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) <br> ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) <br> ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) |
-
----
-
-## **📊 GitHub Stats**
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yashdagar&show_icons=true&theme=default&include_all_commits=true&count_private=true)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yashdagar&layout=compact&langs_count=8&theme=default)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=yashdagar&theme=default)
-
----
-
-## **🤝 Let's Connect**
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashdagar4557@gmail.com)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yoursyash)  
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/fullstackyash)  
-[![Resume](https://img.shields.io/badge/Resume-FF5722?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](#)
-
----
-
-### **"Never stop creating."**
-
-![Profile Views](https://komarev.com/ghpvc/?username=yashdagar&label=Profile%20Views&color=E74C3C&style=for-the-badge)
-
-*Made with love and care by Yash*
+<p align="center">
+  <a href="mailto:by.yashdagar@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/btn-mail-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/btn-mail-dark.svg" height="52" alt="Say hi by email"></picture></a>
+  <a href="https://linkedin.com/in/yoursyash"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/btn-linkedin-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/btn-linkedin-dark.svg" height="52" alt="LinkedIn"></picture></a>
+  <a href="https://leetcode.com/u/yash_says_hi"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/btn-leetcode-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/btn-leetcode-dark.svg" height="52" alt="LeetCode"></picture></a>
+  <a href="https://codeforces.com/profile/yash_says_hi"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/btn-codeforces-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/btn-codeforces-dark.svg" height="52" alt="Codeforces"></picture></a>
+  <a href="https://github.com/yashdagar"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/btn-github-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/btn-github-dark.svg" height="52" alt="GitHub"></picture></a>
+  <a href="https://yashdagar.netlify.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/btn-site-light.svg"><img src="https://raw.githubusercontent.com/yashdagar/yashdagar/readme-assets/btn-site-dark.svg" height="52" alt="Website"></picture></a>
+</p>
